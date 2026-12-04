@@ -1,0 +1,15 @@
+C:\Users\gombos.gergo\source\repos\videojatekok\videojatekok\bin\Debug\net10.0\videojatekok.exe
+C:\Users\gombos.gergo\source\repos\videojatekok\videojatekok\bin\Debug\net10.0\videojatekok.deps.json
+C:\Users\gombos.gergo\source\repos\videojatekok\videojatekok\bin\Debug\net10.0\videojatekok.runtimeconfig.json
+C:\Users\gombos.gergo\source\repos\videojatekok\videojatekok\bin\Debug\net10.0\videojatekok.dll
+C:\Users\gombos.gergo\source\repos\videojatekok\videojatekok\bin\Debug\net10.0\videojatekok.pdb
+C:\Users\gombos.gergo\source\repos\videojatekok\videojatekok\obj\Debug\net10.0\videojatekok.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gombos.gergo\source\repos\videojatekok\videojatekok\obj\Debug\net10.0\videojatekok.AssemblyInfoInputs.cache
+C:\Users\gombos.gergo\source\repos\videojatekok\videojatekok\obj\Debug\net10.0\videojatekok.AssemblyInfo.cs
+C:\Users\gombos.gergo\source\repos\videojatekok\videojatekok\obj\Debug\net10.0\videojatekok.csproj.CoreCompileInputs.cache
+C:\Users\gombos.gergo\source\repos\videojatekok\videojatekok\obj\Debug\net10.0\videojatekok.dll
+C:\Users\gombos.gergo\source\repos\videojatekok\videojatekok\obj\Debug\net10.0\refint\videojatekok.dll
+C:\Users\gombos.gergo\source\repos\videojatekok\videojatekok\obj\Debug\net10.0\videojatekok.pdb
+C:\Users\gombos.gergo\source\repos\videojatekok\videojatekok\obj\Debug\net10.0\videojatekok.genruntimeconfig.cache
+C:\Users\gombos.gergo\source\repos\videojatekok\videojatekok\obj\Debug\net10.0\ref\videojatekok.dll
+C:\Users\gombos.gergo\source\repos\videojatekok\videojatekok\obj\Debug\net10.0\videojat.D42AAA0A.Up2Date
